@@ -1,0 +1,3 @@
+database: parcels.db
+port: 8080
+currency: EUR
